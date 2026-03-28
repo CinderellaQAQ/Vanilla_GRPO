@@ -8,7 +8,7 @@
 使用gsm8k**中文**数据集，由原gsm8k数据集翻译成中文而来，从modelscope上下载得来。./gsm8k目录是原数据集，./GSM8K_zh是中文数据集。数据读入并随机shuffle后，取前30题作为测试集进行评测对比，30题后的题均作为训练集，训练步数决定了所使用的训练集大小，例如训练步数为1000，则训练集为1000题。
 
 # 如何开始
-根据requirements.txt配置好环境，运行脚本run_grpo.sh即可，脚本中包含了不同方式（手动、trl、trl+lora）、不同模型（qwen2.5-0.5B-instruct、qwen3-0.6B、qwen3-0.6B-base、qwen3_14B）的运行入口，以便于相互对比。两个.ipynb文件是手动GRPO（manual_grpo.py）所参考的代码实现。
+根据requirements.txt配置好环境，运行脚本run_grpo.sh即可，脚本中包含了不同方式（手动、trl、trl+lora）、不同模型（qwen2.5-0.5B-instruct、qwen3-0.6B、qwen3-0.6B-base、qwen3_14B）的运行入口，以便于相互对比。两个.ipynb文件是手动GRPO（manual_grpo.py）的参考来源。
 
 # 结果
 结果如下，所有模型的结果均为1000步迭代后的效果：
